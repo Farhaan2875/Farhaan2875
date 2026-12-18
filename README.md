@@ -25,6 +25,8 @@ Currently learning:
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Farhaan2875&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&border=404040" />
 </p>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Farhaan2875&bg_color=0d1117&color=ffffff&line=d1d5db&point=ffffff&area=true&area_color=111827&hide_border=true&title_color=ffffff)](https://github.com/Farhaan2875)
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Farhaan2875&bg_color=0d1117&color=ffffff&line=d1d5db&point=ffffff&area=true&area_color=111827&hide_border=true&title_color=ffffff)](https://github.com/Farhaan2875)
+
 
 
